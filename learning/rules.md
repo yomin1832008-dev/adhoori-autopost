@@ -10,8 +10,21 @@ Made with the `urdu-cartoon-reels` skill plus this repo's engine/ folder. Never 
 - Clarity: every rule, motive and twist is said or shown on screen (labels, chips, counters). No loopholes.
 - Ending: WHY the character chose what it did, then one real-life human example (names like Bilal, Sana, Ahmed; money in rupees), then
   "Aisi hi adhoori kahaniyon ke liye, follow karo." No A/B choice ending.
-- 55-68 s, 14-17 narration lines. Script in Devanagari for TTS, Roman Hinglish for captions.
+  Since the 6 Dec reach audit the ending is COMPRESSED: WHY = one line, real-life = one line, both spoken over the story's final
+  visual (no separate lecture scene longer than 8 s), the follow line is short and the last frame cuts back to the hook image so the reel loops.
+- LENGTH: 35-45 s target, 50 s hard cap (all reels at 58-65 s stalled at ~1,300 views). 9-12 narration lines. Story climax by ~30 s.
+  Script in Devanagari for TTS, Roman Hinglish for captions.
 - Every reel a new theme (see topics.md). Violence implied, never gore (flicker / shadow / cut away).
+
+## Reach rules (from the 6 Dec 2026 audit, see review.md)
+- Seed-audience test decides everything: the first 3 s and completion rate matter more than hashtags or time.
+- Frame 0: the most shocking visual of the story + one huge word + spoken question. No title card, no setup.
+- Something visibly changes every 2-3 s; no shot holds longer than 3 s without a camera move or a pop.
+- Loop: the last frame visually matches the first, so the replay feels seamless.
+- On-screen comment prompt in the last 5 s: a one-word answer question (e.g. "Aap hote to? CHHODTE ya PAKADTE?").
+- Send target: write down who sends this reel to whom ("bhai ko jo EMI pe phone le raha hai") and make the real-life line about that person.
+- Titles: the question in Roman Hinglish, max ~50 chars, plus one emoji. Keep Hindi/Urdu search words (kahani, moral story) in description.
+- Track: views, likes per 1k views, comments, shares/sends, avg watch time. Compare every reel to the median of the last 5.
 
 ## Voice and pronunciation
 - voice 2: Kokoro hm_omega via engine/voice/voice_tight.py (bolna2 breath groups, tight gaps). Male only, adult, glass-clear, never robotic.

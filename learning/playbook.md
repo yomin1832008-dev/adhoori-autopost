@@ -4,10 +4,14 @@ Short, dated, tested tactics for YouTube Shorts and Instagram Reels reach. Each 
 Keep it under 40 lines: merge or drop old lines instead of piling up.
 
 ## Hook and retention
+- 2026-12-06 | 35-45 s reels, story climax by 30 s, compressed WHY + real-life (one line each) | own data: 58-65 s reels all stall ~1.2-1.3k YT views, shortest did best | testing
+- 2026-12-06 | Loop ending: last frame cuts back to the hook frame | cut.pro 2026 reel-stall guide; loops add views + watch time | testing
 - 2026-12-06 | First 1.5 s: flash-forward of the shocking moment + ONE huge word + a spoken question | Fablestick numbers (tunnel 727 vs scam 20 YT views) | testing here
 - 2026-12-06 | Visual change every 2-3 s (punch-ins, chips, slides, stamps) | Fablestick playbook | testing
 
 ## Comments, sends, rewatches
+- 2026-12-06 | On-screen one-word comment question in the last 5 s (not only in the caption) | own data: 0-2 comments per reel | testing
+- 2026-12-06 | Named send target per reel; real-life line written about that person | Instagram: sends per reach is the key non-follower signal | testing
 - 2026-12-06 | Caption line 1 = comment KEYWORD ask tied to a real-life money/family situation | own captions | testing
 - 2026-12-06 | Real-life example people recognise (EMI, ghaata, scam calls) drives sends to family groups | own reasoning | testing
 
