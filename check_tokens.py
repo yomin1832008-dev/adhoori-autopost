@@ -1,4 +1,4 @@
-"""Check which accounts the secrets reach, without posting anything. Prints usernames only, never tokens."""
+"""Check which accounts the secrets reach, without posting anything. Prints usernames and channel names only, never tokens."""
 import os
 import post
 
