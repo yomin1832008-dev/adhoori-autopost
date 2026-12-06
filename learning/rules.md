@@ -12,7 +12,7 @@ Made with the `urdu-cartoon-reels` skill plus this repo's engine/ folder. Never 
   "Aisi hi adhoori kahaniyon ke liye, follow karo." No A/B choice ending.
   Since the 6 Dec reach audit the ending is COMPRESSED: WHY = one line, real-life = one line, both spoken over the story's final
   visual (no separate lecture scene longer than 8 s), the follow line is short and the last frame cuts back to the hook image so the reel loops.
-- LENGTH: 35-45 s target, 50 s hard cap (all reels at 58-65 s stalled at ~1,300 views). 9-12 narration lines. Story climax by ~30 s.
+- LENGTH: 35-40 s target (avg watch time on IG is only 19-26 s), 45 s hard cap (all reels at 58-65 s stalled at ~1,300 views). 9-12 narration lines. Story climax by ~25 s.
   Script in Devanagari for TTS, Roman Hinglish for captions.
 - Every reel a new theme (see topics.md). Violence implied, never gore (flicker / shadow / cut away).
 
@@ -24,6 +24,7 @@ Made with the `urdu-cartoon-reels` skill plus this repo's engine/ folder. Never 
 - On-screen comment prompt in the last 5 s: a one-word answer question (e.g. "Aap hote to? CHHODTE ya PAKADTE?").
 - Send target: write down who sends this reel to whom ("bhai ko jo EMI pe phone le raha hai") and make the real-life line about that person.
 - Titles: the question in Roman Hinglish, max ~50 chars, plus one emoji. Keep Hindi/Urdu search words (kahani, moral story) in description.
+- Goal: IG average watch time >= 60 % of the reel length; shares >= 20 per reel.
 - Track: views, likes per 1k views, comments, shares/sends, avg watch time. Compare every reel to the median of the last 5.
 
 ## Voice and pronunciation
@@ -50,7 +51,8 @@ Made with the `urdu-cartoon-reels` skill plus this repo's engine/ folder. Never 
 - 1080x1920, 45 fps, H.264 crf 19-22, AAC 192k, under 95 MB.
 - Cover 1080x1920 (save as cover.jpg under 2 MB): strongest frame, bold 2-4 word Roman title on a dark plate, "ADHOORI KAHANIYAN" pill, no Hindi/Urdu script.
 - YouTube title: Roman Hinglish question hook + "| Adhoori Kahaniyan", under 70 chars. Description: story in 2-3 lines, lesson, a comment question, 5-8 hashtags incl #shorts.
-- Instagram caption (ig-caption + ig-human): Roman Urdu/Hinglish, line 1 = comment KEYWORD ask with a concrete number, short body with search words
+- Instagram caption (ig-caption + ig-human): Roman Urdu/Hinglish, line 1 = a SEND line naming who to send it to
+  ("Isay us bhai ko bhejo jo ...") - the best reel (1,928 views) used this; "Comment KEYWORD" got 0-2 comments, short body with search words
   ("hindi moral story", "urdu kahani"), one ask, max 5 specific hashtags incl #adhoorikahaniyan. No em dashes. Linter READY.
 
 ## Schedule

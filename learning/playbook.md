@@ -11,6 +11,7 @@ Keep it under 40 lines: merge or drop old lines instead of piling up.
 
 ## Comments, sends, rewatches
 - 2026-12-06 | On-screen one-word comment question in the last 5 s (not only in the caption) | own data: 0-2 comments per reel | testing
+- 2026-12-07 | Caption line 1 = send line naming the person (best reel 1,928 views used it; keyword asks got 0-2 comments) | own IG insights | testing
 - 2026-12-06 | Named send target per reel; real-life line written about that person | Instagram: sends per reach is the key non-follower signal | testing
 - 2026-12-06 | Caption line 1 = comment KEYWORD ask tied to a real-life money/family situation | own captions | testing
 - 2026-12-06 | Real-life example people recognise (EMI, ghaata, scam calls) drives sends to family groups | own reasoning | testing
