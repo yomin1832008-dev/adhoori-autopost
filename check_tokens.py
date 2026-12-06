@@ -8,6 +8,13 @@ if os.environ.get("IG_ACCESS_TOKEN"):
         uid = post.ig_user_id()
         info = post.graph("GET", uid, fields="username")
         print(f"Instagram OK: token reaches @{info.get('username', '?')} (id {uid})")
+        try:
+            media = post.graph("GET", f"{uid}/media", fields="id", limit=1)["data"]
+            if media:
+                ins = post.graph("GET", f"{media[0]['id']}/insights", metric="views")
+                print("Instagram insights OK:", [d.get("name") for d in ins.get("data", [])])
+        except Exception as e:
+            print("Instagram insights FAILED:", post.redact(e)[:400])
         if info.get("username") != "emostryl":
             print("WARNING: this is not @emostryl. Wrong token in IG_ACCESS_TOKEN.")
             ok = False
