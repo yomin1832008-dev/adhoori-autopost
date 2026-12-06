@@ -46,16 +46,20 @@ def review(video_path):
                 break
             time.sleep(3)
         data, last = None, None
-        for model in _models(client):  # quota is per model: fall through on 429
+        models = _models(client)
+        for model in models + models:  # quota is per model; busy models get a second try after a pause
+            if data is not None:
+                break
+            if last is not None and model == models[0]:
+                time.sleep(20)
             try:
                 r = client.models.generate_content(model=model, contents=[f, PROMPT],
                                                    config={"response_mime_type": "application/json"})
                 data = json.loads(r.text)
                 data["model"] = model
-                break
             except Exception as e:
                 last = e
-                if "429" not in str(e) and "RESOURCE_EXHAUSTED" not in str(e) and "404" not in str(e):
+                if not any(c in str(e) for c in ("429", "RESOURCE_EXHAUSTED", "404", "503", "UNAVAILABLE", "500")):
                     raise
         if data is None:
             raise last
