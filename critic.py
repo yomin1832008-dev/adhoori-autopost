@@ -102,3 +102,4 @@ def markdown(data):
 if __name__ == "__main__":  # manual test: python critic.py path/to/video.mp4
     import sys
     print(json.dumps(review(sys.argv[1]), indent=2, ensure_ascii=False))
+# rerun 19:41:06
