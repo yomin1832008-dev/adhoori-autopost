@@ -10,6 +10,7 @@ import json
 import os
 from pathlib import Path
 
+import critic
 import gh
 
 ROOT = Path(__file__).resolve().parent
@@ -51,7 +52,7 @@ def main():
         cover = folder / "cover.jpg"
         meta = cfg.get("meta", {})
         body = [
-            f"@{OWNER} new Adhoori Kahaniyan reel is ready.",
+            f"@{OWNER} new emostryl reel is ready.",
             "",
             f"**Goes live:** {when_text(cfg.get('post_after'))}",
             f"**Platforms:** {', '.join(cfg.get('platforms', []))}",
@@ -66,6 +67,8 @@ def main():
             body += ["", f"**Topic:** {meta.get('topic', '')}",
                      f"**Why this topic:** {meta.get('why', '')}",
                      f"**Quality score:** {meta.get('score', '')}"]
+        if not parts:
+            body += critic.markdown(critic.review(folder / "video.mp4"))
         body += [
             "", "**YouTube title:** " + yt.get("title", ""),
             "", "**Instagram caption:**", "```", ig.get("caption", ""), "```",

@@ -1,0 +1,28 @@
+name: Gemini critic test (no posting)
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "test/critic_sample.mp4"
+      - "critic.py"
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Review sample reel
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          if [ -z "$GEMINI_API_KEY" ]; then echo "GEMINI_API_KEY not set"; exit 1; fi
+          python critic.py test/critic_sample.mp4 | tee critic_result.json
+          python -c "import json,critic;print('\n'.join(critic.markdown(json.load(open('critic_result.json')))))"

@@ -1,0 +1,76 @@
+"""Second-opinion "fresh viewer" review of a queued reel, by Gemini (free tier).
+
+Runs inside notify.py before the preview email. It only adds a score and notes to the
+email; it never blocks or changes a post. Without GEMINI_API_KEY it does nothing.
+"""
+import json
+import os
+import time
+
+PROMPT = """You are a harsh short-form video editor and a typical Pakistani/Indian Instagram Reels viewer
+who has never seen this channel. Watch this Hindi/Urdu cartoon fable reel.
+
+Our numbers: viewers leave after 19-26 seconds on average, and reels stall at ~1,300 views.
+Judge it the way the Reels/Shorts test audience would. Reply ONLY with JSON:
+{"hook_3s": 1-10, "would_keep_watching_at_10s": 1-10, "clear_story": 1-10, "pacing": 1-10,
+ "ending_payoff": 1-10, "would_send_to_someone": 1-10, "overall": 1-10,
+ "first_swipe_second": <second where a bored viewer most likely swipes, number>,
+ "biggest_problem": "<one sentence>", "one_fix": "<one concrete change>",
+ "who_would_you_send_it_to": "<one short phrase or 'nobody'>"}"""
+
+
+def _model(client):
+    want = os.environ.get("GEMINI_MODEL", "").strip()
+    if want:
+        return want
+    names = [m.name.split("/")[-1] for m in client.models.list()
+             if "generateContent" in (getattr(m, "supported_actions", None) or [])]
+    flash = [n for n in names if "flash" in n and "lite" not in n and "image" not in n and "tts" not in n and "live" not in n]
+    return sorted(flash)[-1] if flash else names[0]
+
+
+def review(video_path):
+    key = os.environ.get("GEMINI_API_KEY")
+    if not key or not os.path.exists(video_path):
+        return None
+    try:
+        from google import genai
+        client = genai.Client(api_key=key)
+        f = client.files.upload(file=str(video_path))
+        for _ in range(60):
+            f = client.files.get(name=f.name)
+            if str(getattr(f.state, "name", f.state)) != "PROCESSING":
+                break
+            time.sleep(3)
+        model = _model(client)
+        r = client.models.generate_content(model=model, contents=[f, PROMPT],
+                                           config={"response_mime_type": "application/json"})
+        data = json.loads(r.text)
+        data["model"] = model
+        try:
+            client.files.delete(name=f.name)
+        except Exception:
+            pass
+        return data
+    except Exception as e:  # never block a post on the critic
+        return {"error": str(e)[:300]}
+
+
+def markdown(data):
+    if not data:
+        return []
+    if "error" in data:
+        return ["", f"**Gemini viewer test:** skipped ({data['error'][:150]})"]
+    flag = " ⚠️ weak, consider `/fix`" if (data.get("overall") or 0) < 7 or (data.get("hook_3s") or 0) < 7 else ""
+    return ["", f"**Gemini viewer test ({data.get('model', '')}): {data.get('overall', '?')}/10{flag}**",
+            f"- Hook (3 s): {data.get('hook_3s', '?')}/10 · still watching at 10 s: {data.get('would_keep_watching_at_10s', '?')}/10"
+            f" · likely swipe at: {data.get('first_swipe_second', '?')} s",
+            f"- Story: {data.get('clear_story', '?')}/10 · pacing: {data.get('pacing', '?')}/10 · ending: {data.get('ending_payoff', '?')}/10"
+            f" · would send: {data.get('would_send_to_someone', '?')}/10 ({data.get('who_would_you_send_it_to', '')})",
+            f"- Biggest problem: {data.get('biggest_problem', '')}",
+            f"- One fix: {data.get('one_fix', '')}"]
+
+
+if __name__ == "__main__":  # manual test: python critic.py path/to/video.mp4
+    import sys
+    print(json.dumps(review(sys.argv[1]), indent=2, ensure_ascii=False))
