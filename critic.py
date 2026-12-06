@@ -19,14 +19,17 @@ Judge it the way the Reels/Shorts test audience would. Reply ONLY with JSON:
  "who_would_you_send_it_to": "<one short phrase or 'nobody'>"}"""
 
 
-def _model(client):
+def _models(client):
+    """Flash models newest first, then flash-lite; each has its own small free daily quota."""
     want = os.environ.get("GEMINI_MODEL", "").strip()
     if want:
-        return want
+        return [want]
     names = [m.name.split("/")[-1] for m in client.models.list()
              if "generateContent" in (getattr(m, "supported_actions", None) or [])]
-    flash = [n for n in names if "flash" in n and "lite" not in n and "image" not in n and "tts" not in n and "live" not in n]
-    return sorted(flash)[-1] if flash else names[0]
+    ok = [n for n in names if "flash" in n and not any(x in n for x in ("image", "tts", "live", "audio", "exp"))]
+    full = sorted([n for n in ok if "lite" not in n], reverse=True)
+    lite = sorted([n for n in ok if "lite" in n], reverse=True)
+    return (full + lite)[:6] or names[:1]
 
 
 def review(video_path):
@@ -42,11 +45,20 @@ def review(video_path):
             if str(getattr(f.state, "name", f.state)) != "PROCESSING":
                 break
             time.sleep(3)
-        model = _model(client)
-        r = client.models.generate_content(model=model, contents=[f, PROMPT],
-                                           config={"response_mime_type": "application/json"})
-        data = json.loads(r.text)
-        data["model"] = model
+        data, last = None, None
+        for model in _models(client):  # quota is per model: fall through on 429
+            try:
+                r = client.models.generate_content(model=model, contents=[f, PROMPT],
+                                                   config={"response_mime_type": "application/json"})
+                data = json.loads(r.text)
+                data["model"] = model
+                break
+            except Exception as e:
+                last = e
+                if "429" not in str(e) and "RESOURCE_EXHAUSTED" not in str(e) and "404" not in str(e):
+                    raise
+        if data is None:
+            raise last
         try:
             client.files.delete(name=f.name)
         except Exception:
