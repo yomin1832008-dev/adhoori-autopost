@@ -33,3 +33,4 @@ else:
     print("YouTube: secrets not set yet (posts will skip YouTube)")
 raise SystemExit(0 if ok else 1)
 # checked 2026-12-06T17:30:46Z
+# 18:54:04
