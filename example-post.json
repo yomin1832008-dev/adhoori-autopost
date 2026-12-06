@@ -1,0 +1,16 @@
+{
+  "approved": true,
+  "post_after": "2026-12-07T21:07:00+05:00",
+  "platforms": ["youtube", "instagram"],
+  "youtube": {
+    "title": "Is Chhipkali Ne Apni Hi Poonch Khud Kyun Chhod Di? | Adhoori Kahaniyan",
+    "description": "Billi ne chhipkali ki poonch pakdi...\n\n#adhoorikahaniyan #hindimoralstory #hindikahani #shorts",
+    "tags": ["adhoori kahaniyan", "hindi moral story", "urdu kahani"],
+    "privacy": "public",
+    "ai_generated": true
+  },
+  "instagram": {
+    "caption": "Comment CHHOD agar ...\n\n#adhoorikahaniyan #hindistories #moralstory"
+  },
+  "meta": {"topic": "...", "animal": "...", "theme": "...", "hook": "...", "length_s": 65, "why": "...", "score": "..."}
+}
