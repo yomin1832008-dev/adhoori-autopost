@@ -50,6 +50,70 @@ def instagram_stats(media_id):
     return data
 
 
+IG_REEL_METRICS = ["views", "reach", "saved", "shares", "total_interactions",
+                   "ig_reels_avg_watch_time", "ig_reels_video_view_total_time"]
+
+
+def ig_insights(media_id, h):
+    """Ask for each metric on its own, so one unsupported metric never hides the others."""
+    out = {}
+    for m in IG_REEL_METRICS:
+        try:
+            r = requests.get(f"{GRAPH}/{media_id}/insights", headers=h, params={"metric": m}, timeout=30).json()
+        except Exception:
+            continue
+        for d in r.get("data", []):
+            vals = d.get("values") or [{}]
+            if "value" in vals[0]:
+                out[d["name"]] = vals[0]["value"]
+    return out
+
+
+def instagram_account():
+    """Every post on the Instagram account, including reels posted by hand before the autopost existed."""
+    token = os.environ.get("IG_ACCESS_TOKEN")
+    if not token:
+        return []
+    from post import ig_user_id
+    h = {"Authorization": "Bearer " + token}
+    uid = ig_user_id()
+    url, params, posts = f"{GRAPH}/{uid}/media", {"fields": "id,caption,timestamp,permalink,media_type,media_product_type,like_count,comments_count", "limit": 50}, []
+    while url and len(posts) < 200:
+        r = requests.get(url, headers=h, params=params, timeout=30).json()
+        for p in r.get("data", []):
+            p["caption"] = (p.get("caption") or "")[:300]
+            p["insights"] = ig_insights(p["id"], h)
+            posts.append(p)
+        url, params = r.get("paging", {}).get("next"), None
+    return posts
+
+
+def youtube_account():
+    """Every upload on the YouTube channel with its numbers, title, length and privacy."""
+    if not os.environ.get("YT_REFRESH_TOKEN"):
+        return []
+    from post import youtube_client
+    yt = youtube_client()
+    ch = yt.channels().list(part="contentDetails,statistics", mine=True).execute()["items"][0]
+    uploads = ch["contentDetails"]["relatedPlaylists"]["uploads"]
+    ids, token = [], None
+    while len(ids) < 200:
+        resp = yt.playlistItems().list(part="contentDetails", playlistId=uploads, maxResults=50, pageToken=token).execute()
+        ids += [i["contentDetails"]["videoId"] for i in resp.get("items", [])]
+        token = resp.get("nextPageToken")
+        if not token:
+            break
+    out = []
+    for i in range(0, len(ids), 50):
+        resp = yt.videos().list(part="snippet,statistics,contentDetails,status", id=",".join(ids[i:i + 50])).execute()
+        for v in resp.get("items", []):
+            s = v.get("statistics", {})
+            out.append({"id": v["id"], "title": v["snippet"]["title"], "published": v["snippet"]["publishedAt"],
+                        "duration": v["contentDetails"].get("duration"), "privacy": v["status"].get("privacyStatus"),
+                        **{k: int(s[k]) for k in ("viewCount", "likeCount", "commentCount") if k in s}})
+    return out
+
+
 def main():
     rows = []
     for folder in sorted(p for p in POSTED.iterdir() if p.is_dir()) if POSTED.exists() else []:
@@ -82,9 +146,17 @@ def main():
             print("Instagram stats skipped for", r["slug"], e)
             entry["instagram"] = {}
         report.append(entry)
+    account = {}
+    for name, fn in (("instagram", instagram_account), ("youtube", youtube_account)):
+        try:
+            account[name] = fn()
+        except Exception as e:  # keep going; a missing platform is reported, not guessed
+            print(f"{name} account stats skipped:", str(e)[:300])
+            account[name] = []
     OUT.parent.mkdir(exist_ok=True)
     OUT.write_text(json.dumps({"updated": dt.datetime.now(dt.timezone.utc).isoformat(),
-                               "posts": report}, indent=2, ensure_ascii=False) + "\n")
+                               "posts": report, "account": account}, indent=2, ensure_ascii=False) + "\n")
+    print(f"account: {len(account['instagram'])} Instagram posts, {len(account['youtube'])} YouTube uploads")
     print(f"analytics for {len(report)} posts")
 
 

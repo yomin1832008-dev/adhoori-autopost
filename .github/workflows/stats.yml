@@ -4,6 +4,9 @@ on:
   schedule:
     - cron: "15 3 * * *"
   workflow_dispatch:
+  push:
+    paths:
+      - "stats.py"
 
 permissions:
   contents: write
