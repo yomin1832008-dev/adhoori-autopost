@@ -2,11 +2,6 @@ name: Gemini critic test (no posting)
 
 on:
   workflow_dispatch:
-  push:
-    paths:
-      - "test/critic_sample.mp4"
-      - "critic.py"
-
 permissions:
   contents: read
 
