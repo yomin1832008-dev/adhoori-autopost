@@ -50,8 +50,8 @@ def instagram_stats(media_id):
     return data
 
 
-IG_REEL_METRICS = ["views", "reach", "saved", "shares", "total_interactions",
-                   "ig_reels_avg_watch_time", "ig_reels_video_view_total_time"]
+IG_REEL_METRICS = ["views", "reach", "saved", "shares", "likes", "comments", "total_interactions",
+                   "ig_reels_avg_watch_time", "ig_reels_video_view_total_time", "follows", "profile_visits"]
 
 
 def ig_insights(media_id, h):
@@ -77,7 +77,9 @@ def instagram_account():
     from post import ig_user_id
     h = {"Authorization": "Bearer " + token}
     uid = ig_user_id()
-    url, params, posts = f"{GRAPH}/{uid}/media", {"fields": "id,caption,timestamp,permalink,media_type,media_product_type,like_count,comments_count", "limit": 50}, []
+    prof = requests.get(f"{GRAPH}/{uid}", headers=h, params={"fields": "username,followers_count,media_count"}, timeout=30).json()
+    print("profile:", {k: prof.get(k) for k in ("username", "followers_count", "media_count")})
+    url, params, posts = f"{GRAPH}/{uid}/media", {"fields": "id,caption,timestamp,permalink,media_type,media_product_type,like_count,comments_count", "limit": 50}, [{"profile": {k: prof.get(k) for k in ("username", "followers_count", "media_count")}}]
     while url and len(posts) < 200:
         r = requests.get(url, headers=h, params=params, timeout=30).json()
         for p in r.get("data", []):
