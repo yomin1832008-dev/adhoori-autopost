@@ -30,12 +30,12 @@ jobs:
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
-        run: python stats.py
+        run: python stats.py && python tools/reels_csv.py
       - name: Save
         run: |
           git config user.name "adhoori-bot"
           git config user.email "adhoori-bot@users.noreply.github.com"
-          git add learning/analytics.json || true
+          git add learning/analytics.json analytics/reels.csv || true
           if ! git diff --cached --quiet; then
             git commit -m "Stats update [skip ci]"
             git pull --rebase

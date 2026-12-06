@@ -77,6 +77,8 @@ def main():
             "Reply to this email (or comment here) with:",
             "- `/stop` to hold it",
             "- `/fix what to change` to hold it and get a remade version",
+            "- `/approve` to post it now · `/idea <text>` adds Pitch D to the next Arena",
+            "- `/status` · `/lessons` · `/report` · `/run` · `/bank` (see learning/COUNCIL.md §9)",
             f"<!-- slug:{folder.name} -->",
         ]
         kind = "Long video" if cfg.get("meta", {}).get("format") == "long" else "Reel"

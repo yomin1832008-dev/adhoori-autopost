@@ -47,7 +47,8 @@ Posts Adhoori Kahaniyan (Hindi/Urdu cartoon fable) reels to YouTube and Instagra
 - A daily Claude run (scheduled task "Adhoori Kahaniyan daily reel") makes 1 reel with the `urdu-cartoon-reels` skill and this repo's `engine/`,
   and puts it in `queue/<slug>/` with `"approved": true` and `post_after` 21:07 Pakistan time.
 - `notify.py` opens a GitHub issue per new reel, so you get an email preview with the video link and caption.
-- Do nothing and it posts at 21:07. Reply `/stop` to hold it, or `/fix what to change` to hold it and get a remake in the next run.
+- Do nothing and it posts at 21:07. Reply `/stop` to hold it, or `/fix what to change` to hold it and get a remake in the next run. More commands (`/approve`, `/idea`, `/status`, `/lessons`, `/report`, `/run`, `/bank`) are in learning/COUNCIL.md §9.
+- The daily run follows the EMOSTRYL COUNCIL (learning/COUNCIL.md) and keeps its memory in state/.
 - `stats.py` runs daily and saves views and likes to `learning/analytics.json`.
 - `learning/rules.md`, `feedback.md`, `topics.md`, `review.md` and `playbook.md` are what the daily run learns from.
 - A platform whose secrets are not set yet is skipped (not failed), so Instagram can go live before YouTube.
