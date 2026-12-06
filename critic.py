@@ -19,17 +19,22 @@ Judge it the way the Reels/Shorts test audience would. Reply ONLY with JSON:
  "who_would_you_send_it_to": "<one short phrase or 'nobody'>"}"""
 
 
+PREFERRED = ["gemini-3.8-flash", "gemini-3.6-flash", "gemini-flash-latest", "gemini-3.5-flash-lite", "gemini-flash-lite-latest"]
+
+
 def _models(client):
-    """Flash models newest first, then flash-lite; each has its own small free daily quota."""
+    """Free-tier flash models, newest first (each has its own small daily quota)."""
     want = os.environ.get("GEMINI_MODEL", "").strip()
     if want:
         return [want]
-    names = [m.name.split("/")[-1] for m in client.models.list()
-             if "generateContent" in (getattr(m, "supported_actions", None) or [])]
-    ok = [n for n in names if "flash" in n and not any(x in n for x in ("image", "tts", "live", "audio", "exp"))]
-    full = sorted([n for n in ok if "lite" not in n], reverse=True)
-    lite = sorted([n for n in ok if "lite" in n], reverse=True)
-    return (full + lite)[:6] or names[:1]
+    try:
+        names = {m.name.split("/")[-1] for m in client.models.list()}
+    except Exception:
+        names = set()
+    picked = [m for m in PREFERRED if not names or m in names]
+    extra = sorted([n for n in names if n.startswith("gemini-") and "flash" in n and n not in PREFERRED
+                    and not any(x in n for x in ("image", "tts", "live", "audio", "exp", "2.", "1."))], reverse=True)
+    return (picked + extra)[:6] or PREFERRED
 
 
 def review(video_path, limit_s=150):
@@ -71,6 +76,8 @@ def _review(video_path):
                 data["model"] = model
             except Exception as e:
                 last = e
+                import sys
+                print(f"[critic] {model}: {str(e)[:160]}", file=sys.stderr)
                 if not any(c in str(e) for c in ("429", "RESOURCE_EXHAUSTED", "404", "503", "UNAVAILABLE", "500")):
                     raise
         if data is None:
@@ -102,4 +109,4 @@ def markdown(data):
 if __name__ == "__main__":  # manual test: python critic.py path/to/video.mp4
     import sys
     print(json.dumps(review(sys.argv[1]), indent=2, ensure_ascii=False))
-# rerun 19:41:06
+# x 19:41:06
