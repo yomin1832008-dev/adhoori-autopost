@@ -32,7 +32,19 @@ def _models(client):
     return (full + lite)[:6] or names[:1]
 
 
-def review(video_path):
+def review(video_path, limit_s=150):
+    """Never lets the preview email wait more than limit_s seconds."""
+    import threading
+    box = {}
+    t = threading.Thread(target=lambda: box.update(r=_review(video_path)), daemon=True)
+    t.start()
+    t.join(limit_s)
+    if "r" in box:
+        return box["r"]
+    return {"error": f"Gemini did not answer within {limit_s} s (free quota used up or model busy)"} if os.environ.get("GEMINI_API_KEY") else None
+
+
+def _review(video_path):
     key = os.environ.get("GEMINI_API_KEY")
     if not key or not os.path.exists(video_path):
         return None
