@@ -10,3 +10,4 @@ One line per reel: date | slug | animal | theme | hook. Never repeat a theme or 
 2026-12-03 | hirni-sher-dekh-kar | deer + lions | fear is used to herd you (panic selling, scare calls) | Hirni sher ko dekh kar bhi nahi bhaagi
 2026-12-04 | haathi-pul | elephants + bridge | dekha-dekhi, your weight is not their weight (EMI trap) | Sab ne pul paar kiya, sirf is haathi ne mana kiya
 2026-12-04 | chhipkali-poonch | lizards + cat | sunk cost: drop what grows back to save what doesn't | Billi ne chhipkali pakdi, par haath sirf poonch aayi
+2026-12-07 | matka-kankar | crow + pot | jugaad: paying one loan with another (stones take tomorrow's water space) | Pyase kauwe ki kahani sab ne suni, par matke mein sirf patthar reh gaye

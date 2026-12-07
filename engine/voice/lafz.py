@@ -5,6 +5,7 @@ import re
 
 # word-level overrides (Devanagari -> phonemes the way people in Pakistan/India actually say them)
 WORDS = {
+    "छह": "ʧʰˈɛː", "बूढ़ा": "bˈuːɽʱaː", "बूढ़े": "bˈuːɽʱeː",
     "कौवे": "kˈʌʋːiː", "कौवा": "kˈʌʋːaː", "कौवों": "kˈʌʋːõ", "कौआ": "kˈʌʋːaː",
     "लोमड़ी": "lˈuːmɾiː", "लोमड़ियाँ": "lˈuːmɾijãː",
     "मुँह": "mˈũː", "मुंह": "mˈũː",

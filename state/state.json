@@ -1,13 +1,17 @@
 {
   "cycle": "EMO-2026-12-07",
-  "phase": "0/10 Wake up (first council run)",
-  "idea": null,
+  "phase": "9/10 Publish (manual catch-up)",
+  "idea": "Pyasa kauwa, matke mein sirf patthar (manual)",
   "fallback": null,
   "revision": 0,
   "open_issues": [],
-  "experiment": "EXP-1 HOOK-NAME vs HOOK-SHOCK: not started, arm NAME first",
-  "median_10": {"views": null, "hold_3s": "n/a", "avg_watch_pct": null},
+  "experiment": "EXP-1 HOOK-NAME vs HOOK-SHOCK: arm NAME, reel 1 of 3",
+  "median_10": {
+    "views": null,
+    "hold_3s": "n/a",
+    "avg_watch_pct": null
+  },
   "stuck": false,
-  "next_action": "Daily run 13:41 PKT: Loop Keeper situation report, then Brief",
-  "updated": "2026-12-07T01:00:00+05:00"
+  "next_action": "13:41 PKT daily run: Phase 0 learning on this reel, then arm SHOCK",
+  "updated": "2026-12-07T23:25:00+05:00"
 }

@@ -1,0 +1,42 @@
+{
+  "approved": true,
+  "post_after": "2026-12-07T23:21:32+05:00",
+  "platforms": [
+    "youtube",
+    "instagram"
+  ],
+  "youtube": {
+    "title": "Matke Mein Sirf Patthar Kyun Reh Gaye? 🐦 | Adhoori Kahaniyan",
+    "description": "Pyase kauwe ki kahani sab ne suni, par matke mein kankar daalne ke baad kya hua? Chhe din baad matka patthar se bhara tha aur paani ek boond nahi.\nBuddha kauwa roz door nadi tak udta raha, thakta raha, par kabhi pyasa nahi raha. Kankar aaj ka paani deta hai, par kal ki jagah kha leta hai. Jugaad se loan chukana bhi yahi hai.\nAap kaunsa raasta chunte? Comment karo KANKAR ya NADI.\nHindi moral story, urdu kahani, adhoori kahani.\n#shorts #adhoorikahaniyan #hindimoralstory #urdukahani #moneylesson #pyasakauwa",
+    "tags": [
+      "hindi moral story",
+      "urdu kahani",
+      "pyasa kauwa",
+      "adhoori kahaniyan",
+      "loan",
+      "moral story",
+      "shorts"
+    ],
+    "privacy": "public",
+    "ai_generated": true
+  },
+  "instagram": {
+    "caption": "Isay us dost ko bhejo jo ek loan chukane ke liye doosra loan utha raha hai.\n\nPyase kauwe ki kahani sab ne suni: kankar daale, paani upar aaya, sab ne taaliyan bajayin. Is Hindi kahani mein agle chhe din ka sach hai.\n\nKauwa roz kankar daalta raha. Chhe din baad matka patthar se bhara tha aur paani ek boond nahi. Buddha kauwa roz nadi tak udta tha, thakta tha, par kabhi pyasa nahi raha.\n\nJugaad aaj ka kaam chalata hai, kal ki jagah kha jata hai. Bilal ne card ka bill chukane ko naya loan liya, aaj uska matka bhi patthar se bhara hai.\n\nKaunsa raasta chunte? Comment karo KANKAR ya NADI.\n\n#adhoorikahaniyan #hindimoralstory #urdukahani #pyasakauwa #moneylesson"
+  },
+  "meta": {
+    "topic": "Pyasa kauwa, matke mein kankar: the stones eat tomorrow's space",
+    "source_story": "Pyasa kauwa (thirsty crow and the pot)",
+    "animal": "crow",
+    "theme": "jugaad: paying one loan with another (today's water, tomorrow's space)",
+    "hook": "Pyase kauwe ki kahani sab ne suni, par matke mein sirf patthar reh gaye.",
+    "hook_type": "NAME",
+    "experiment": "EXP-1 arm NAME",
+    "first_frame": "pot overflowing with stones, dry, slumped crow, huge word PATTHAR!",
+    "send_target": "dost jo ek loan chukane ke liye doosra loan utha raha hai",
+    "lever": "3 s hold + sends",
+    "length_s": 40.8,
+    "why": "Made by hand on 7 Dec after the daily run hit the usage limit; theme from the loan/EMI worry seen in earlier audits; format follows learning/rules.md and COUNCIL.md",
+    "arena_score": "n/a (manual run)",
+    "review_score": "self-check: armqa 0, textqa 0, -14.1 LUFS, no black/freeze"
+  }
+}
