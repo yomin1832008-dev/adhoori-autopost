@@ -1,74 +1,117 @@
 {
-  "updated": "2026-12-07T04:22:42.509941+00:00",
-  "posts": [],
+  "updated": "2026-12-08T04:14:45.747636+00:00",
+  "posts": [
+    {
+      "slug": "2026-12-07-matka-kankar",
+      "topic": "Pyasa kauwa, matke mein kankar: the stones eat tomorrow's space",
+      "hook": "Pyase kauwe ki kahani sab ne suni, par matke mein sirf patthar reh gaye.",
+      "genre": null,
+      "slot": null,
+      "posted_at": "2026-12-07T18:25:23.313929+00:00",
+      "youtube": {
+        "viewCount": 1,
+        "likeCount": 0,
+        "commentCount": 0
+      },
+      "instagram": {
+        "like_count": 2,
+        "comments_count": 0,
+        "views": 165,
+        "reach": 139,
+        "saved": 0,
+        "shares": 0
+      }
+    }
+  ],
   "account": {
     "instagram": [
       {
         "profile": {
           "username": "emostryl",
-          "followers_count": 4,
-          "media_count": 8
+          "followers_count": 6,
+          "media_count": 9
+        }
+      },
+      {
+        "id": "18100453730403967",
+        "caption": "Isay us dost ko bhejo jo ek loan chukane ke liye doosra loan utha raha hai.\n\nPyase kauwe ki kahani sab ne suni: kankar daale, paani upar aaya, sab ne taaliyan bajayin. Is Hindi kahani mein agle chhe din ka sach hai.\n\nKauwa roz kankar daalta raha. Chhe din baad matka patthar se bhara tha aur paani ek",
+        "comments_count": 0,
+        "like_count": 2,
+        "media_product_type": "REELS",
+        "media_type": "VIDEO",
+        "permalink": "https://www.instagram.com/reel/DgqESIxBzhI/",
+        "timestamp": "2026-12-07T18:25:16+0000",
+        "insights": {
+          "views": 165,
+          "reach": 139,
+          "saved": 0,
+          "shares": 0,
+          "likes": 2,
+          "comments": 0,
+          "total_interactions": 3,
+          "ig_reels_avg_watch_time": 13481,
+          "ig_reels_video_view_total_time": 1914396
         }
       },
       {
         "id": "18118388630131173",
         "caption": "Comment WAZAN agar aapne bhi kabhi kisi ki dekha dekhi 12 qiston wala phone liya hai.\n\nSab ne purana pul paar kiya. Bandar 20 kilo, hiran 50 kilo. Sirf haathi ruka, kyunki pul ki hadd 500 kilo thi aur woh 4,000 ka tha.\n\nEk jawaan haathi bola, sab gaye, main bhi jaunga. Beech pul par, karak.\n\nSabse k",
         "comments_count": 0,
-        "like_count": 22,
+        "like_count": 24,
         "media_product_type": "REELS",
         "media_type": "VIDEO",
         "permalink": "https://www.instagram.com/reel/Dgm7VXaKQzE/",
         "timestamp": "2026-12-06T13:11:04+0000",
         "insights": {
-          "views": 1336,
-          "reach": 1207,
-          "saved": 4,
+          "views": 1342,
+          "reach": 1214,
+          "saved": 3,
           "shares": 2,
-          "likes": 22,
+          "likes": 24,
           "comments": 0,
-          "total_interactions": 29,
-          "ig_reels_avg_watch_time": 25698,
-          "ig_reels_video_view_total_time": 30864477
+          "total_interactions": 30,
+          "ig_reels_avg_watch_time": 25662,
+          "ig_reels_video_view_total_time": 30974635
         }
       },
       {
         "id": "18046987682838885",
         "caption": "Comment HANKA agar aapko bhi kabhi \"10 minute mein account band\" wali call aayi hai.\n\nSher zor zor se dahaad raha tha, poora jhund bhaaga. Sirf ek hirni ruki, kyunke hawa ruki thi phir bhi ghaas hil rahi thi.\n\nSher shikaar ke liye nahi, haankne ke liye dahaada tha. Asli shikari ghaas mein chhupe the",
         "comments_count": 0,
-        "like_count": 21,
+        "like_count": 22,
         "media_product_type": "REELS",
         "media_type": "VIDEO",
         "permalink": "https://www.instagram.com/reel/DglO3q3KCNR/",
         "timestamp": "2026-12-05T21:23:06+0000",
         "insights": {
-          "views": 1404,
-          "reach": 1310,
+          "views": 1405,
+          "reach": 1313,
           "saved": 0,
           "shares": 0,
-          "likes": 21,
+          "likes": 22,
           "comments": 0,
-          "total_interactions": 22,
-          "ig_reels_avg_watch_time": 25284,
-          "ig_reels_video_view_total_time": 32895610
+          "total_interactions": 23,
+          "ig_reels_avg_watch_time": 25275,
+          "ig_reels_video_view_total_time": 32908728
         }
       },
       {
         "id": "18039503735888284",
         "caption": "Comment DAANA agar kisi app ne aapko bhi pehle hafte 5,000 ka free credit diya tha.\n\nEk aadmi roz subah, usi jagah, usi waqt talaab mein muft daana daalta tha. Saari machhliyaan moti ho gayin. Sirf ek ne 3 din tak ek daana nahi khaya.\n\nChauthe din daana nahi gira, jaal gira. Kaai mein chhupi sirf wo",
         "comments_count": 0,
-        "like_count": 16,
+        "like_count": 17,
         "media_product_type": "REELS",
         "media_type": "VIDEO",
         "permalink": "https://www.instagram.com/reel/DghlpY1KRP3/",
         "timestamp": "2026-12-04T15:51:37+0000",
         "insights": {
           "views": 1391,
-          "reach": 1290,
+          "reach": 1292,
           "saved": 0,
           "shares": 2,
-          "likes": 16,
+          "likes": 17,
           "comments": 0,
-          "total_interactions": 19,
+          "total_interactions": 20,
           "ig_reels_avg_watch_time": 21051,
           "ig_reels_video_view_total_time": 27198669
         }
@@ -77,21 +120,21 @@
         "id": "18109771844526215",
         "caption": "Comment ZAMEEN agar aapne bhi kabhi 3 mahine late salary wali job chhodi aur sab ne pagal kaha.\n\nChidiya ne jungle ka sabse khoobsurat ghonsla banaya. Phir ped par laal nishaan dekha, aur raaton raat apna hi ghonsla tinka tinka tod diya.\n\nSab hanse. Agli subah aara chala, aur kaanton wali jhaadi mei",
         "comments_count": 2,
-        "like_count": 69,
+        "like_count": 70,
         "media_product_type": "REELS",
         "media_type": "VIDEO",
         "permalink": "https://www.instagram.com/reel/Dge3jmyqrMD/",
         "timestamp": "2026-12-03T10:05:43+0000",
         "insights": {
-          "views": 1347,
-          "reach": 1193,
+          "views": 1349,
+          "reach": 1196,
           "saved": 2,
           "shares": 28,
-          "likes": 69,
+          "likes": 70,
           "comments": 2,
-          "total_interactions": 105,
-          "ig_reels_avg_watch_time": 20899,
-          "ig_reels_video_view_total_time": 24556425
+          "total_interactions": 106,
+          "ig_reels_avg_watch_time": 20916,
+          "ig_reels_video_view_total_time": 24618530
         }
       },
       {
@@ -104,15 +147,15 @@
         "permalink": "https://www.instagram.com/reel/DgaDCT9KZpV/",
         "timestamp": "2026-12-01T13:09:44+0000",
         "insights": {
-          "views": 1502,
-          "reach": 1309,
+          "views": 1503,
+          "reach": 1314,
           "saved": 3,
           "shares": 25,
           "likes": 46,
           "comments": 2,
           "total_interactions": 80,
-          "ig_reels_avg_watch_time": 19128,
-          "ig_reels_video_view_total_time": 25727932
+          "ig_reels_avg_watch_time": 19115,
+          "ig_reels_video_view_total_time": 25729667
         }
       },
       {
@@ -125,61 +168,71 @@
         "permalink": "https://www.instagram.com/reel/DgXzbWVqdwY/",
         "timestamp": "2026-11-30T16:15:36+0000",
         "insights": {
-          "views": 1931,
-          "reach": 1751,
+          "views": 1933,
+          "reach": 1753,
           "saved": 2,
           "shares": 19,
           "likes": 58,
           "comments": 0,
           "total_interactions": 80,
-          "ig_reels_avg_watch_time": 21885,
-          "ig_reels_video_view_total_time": 37905330
+          "ig_reels_avg_watch_time": 21876,
+          "ig_reels_video_view_total_time": 37934449
         }
       },
       {
         "id": "17919571251517053",
         "caption": "Share it us dost ke saath jise sab ne darpok kaha tha, par aakhir mein wahi sahi nikla.\n\nLomdi aur angoor ki kahani yaad hai? Bachpan mein sab ne suni. Lomdi kood kood ke thak gayi, munh banaya, aur boli ke angoor khatte hain.\n\nIs Hindi kahani mein aisa nahi hua. Teesre jump pe uska panja angoor tak",
         "comments_count": 0,
-        "like_count": 22,
+        "like_count": 23,
         "media_product_type": "REELS",
         "media_type": "VIDEO",
         "permalink": "https://www.instagram.com/reel/DgUtj00q-z1/",
         "timestamp": "2026-11-29T11:23:16+0000",
         "insights": {
-          "views": 476,
-          "reach": 418,
+          "views": 477,
+          "reach": 419,
           "saved": 1,
           "shares": 3,
-          "likes": 22,
+          "likes": 23,
           "comments": 0,
-          "total_interactions": 28,
-          "ig_reels_avg_watch_time": 16684,
-          "ig_reels_video_view_total_time": 7240959
+          "total_interactions": 29,
+          "ig_reels_avg_watch_time": 16823,
+          "ig_reels_video_view_total_time": 7318237
         }
       },
       {
         "id": "17961464682017327",
         "caption": "Tum kachua hote to kya karte? Comment mein likho A ya B. Main sabke jawab padhunga.\n\nKachua aur hans ki kahani hum sabne bachpan mein suni hai. Ek baatuni kachua, jo apni zubaan ki wajah se gir gaya.\n\nLekin Panchatantra ki kahani ka ek hissa kabhi kisi ne nahi sunaya. Us din aasmaan se kachue ne kuc",
         "comments_count": 2,
-        "like_count": 14,
+        "like_count": 15,
         "media_product_type": "REELS",
         "media_type": "VIDEO",
         "permalink": "https://www.instagram.com/reel/DgS8q4QqmQA/",
         "timestamp": "2026-11-28T18:56:33+0000",
         "insights": {
-          "views": 265,
-          "reach": 225,
+          "views": 269,
+          "reach": 226,
           "saved": 1,
           "shares": 405,
-          "likes": 14,
+          "likes": 15,
           "comments": 2,
-          "total_interactions": 423,
-          "ig_reels_avg_watch_time": 17571,
-          "ig_reels_video_view_total_time": 4129340
+          "total_interactions": 424,
+          "ig_reels_avg_watch_time": 17750,
+          "ig_reels_video_view_total_time": 4206760
         }
       }
     ],
     "youtube": [
+      {
+        "id": "M7gB0GOLnKM",
+        "title": "Matke Mein Sirf Patthar Kyun Reh Gaye? 🐦 | Adhoori Kahaniyan",
+        "published": "2026-12-07T18:25:04Z",
+        "duration": "PT41S",
+        "privacy": "public",
+        "viewCount": 1,
+        "likeCount": 0,
+        "commentCount": 0
+      },
       {
         "id": "VooZuAahqmc",
         "title": "Sab Ne Pul Paar Kiya, Sirf Is Haathi Ne Mana Kyun Kiya? 🐘 | Adhoori Kahaniyan",
@@ -206,7 +259,7 @@
         "published": "2026-12-03T13:30:15Z",
         "duration": "PT58S",
         "privacy": "public",
-        "viewCount": 1344,
+        "viewCount": 1350,
         "likeCount": 26,
         "commentCount": 0
       },
@@ -216,7 +269,7 @@
         "published": "2026-12-02T11:00:20Z",
         "duration": "PT1M3S",
         "privacy": "public",
-        "viewCount": 1217,
+        "viewCount": 1219,
         "likeCount": 15,
         "commentCount": 2
       }
