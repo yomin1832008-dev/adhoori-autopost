@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T04:14:45.747636+00:00",
+  "updated": "2026-12-09T04:40:30.916975+00:00",
   "posts": [
     {
       "slug": "2026-12-07-matka-kankar",
@@ -9,15 +9,15 @@
       "slot": null,
       "posted_at": "2026-12-07T18:25:23.313929+00:00",
       "youtube": {
-        "viewCount": 1,
+        "viewCount": 2,
         "likeCount": 0,
         "commentCount": 0
       },
       "instagram": {
-        "like_count": 2,
+        "like_count": 3,
         "comments_count": 0,
-        "views": 165,
-        "reach": 139,
+        "views": 184,
+        "reach": 158,
         "saved": 0,
         "shares": 0
       }
@@ -36,21 +36,21 @@
         "id": "18100453730403967",
         "caption": "Isay us dost ko bhejo jo ek loan chukane ke liye doosra loan utha raha hai.\n\nPyase kauwe ki kahani sab ne suni: kankar daale, paani upar aaya, sab ne taaliyan bajayin. Is Hindi kahani mein agle chhe din ka sach hai.\n\nKauwa roz kankar daalta raha. Chhe din baad matka patthar se bhara tha aur paani ek",
         "comments_count": 0,
-        "like_count": 2,
+        "like_count": 3,
         "media_product_type": "REELS",
         "media_type": "VIDEO",
         "permalink": "https://www.instagram.com/reel/DgqESIxBzhI/",
         "timestamp": "2026-12-07T18:25:16+0000",
         "insights": {
-          "views": 165,
-          "reach": 139,
+          "views": 184,
+          "reach": 158,
           "saved": 0,
           "shares": 0,
-          "likes": 2,
+          "likes": 3,
           "comments": 0,
-          "total_interactions": 3,
-          "ig_reels_avg_watch_time": 13481,
-          "ig_reels_video_view_total_time": 1914396
+          "total_interactions": 4,
+          "ig_reels_avg_watch_time": 13284,
+          "ig_reels_video_view_total_time": 2138801
         }
       },
       {
@@ -126,15 +126,15 @@
         "permalink": "https://www.instagram.com/reel/Dge3jmyqrMD/",
         "timestamp": "2026-12-03T10:05:43+0000",
         "insights": {
-          "views": 1349,
-          "reach": 1196,
+          "views": 1355,
+          "reach": 1200,
           "saved": 2,
           "shares": 28,
           "likes": 70,
           "comments": 2,
           "total_interactions": 106,
-          "ig_reels_avg_watch_time": 20916,
-          "ig_reels_video_view_total_time": 24618530
+          "ig_reels_avg_watch_time": 20849,
+          "ig_reels_video_view_total_time": 24623302
         }
       },
       {
@@ -147,22 +147,22 @@
         "permalink": "https://www.instagram.com/reel/DgaDCT9KZpV/",
         "timestamp": "2026-12-01T13:09:44+0000",
         "insights": {
-          "views": 1503,
-          "reach": 1314,
+          "views": 1506,
+          "reach": 1316,
           "saved": 3,
           "shares": 25,
           "likes": 46,
           "comments": 2,
           "total_interactions": 80,
-          "ig_reels_avg_watch_time": 19115,
-          "ig_reels_video_view_total_time": 25729667
+          "ig_reels_avg_watch_time": 19077,
+          "ig_reels_video_view_total_time": 25735100
         }
       },
       {
         "id": "17998379907118372",
         "caption": "Share it us bhai ya behen ke saath jis se aapki sab se zyada ladaai hoti hai.\n\nBandar aur billi wali ye kahani hum sab ne bachpan mein suni hai: do billiyan, ek roti aur ek chalaak bandar. Bandar insaaf ke naam pe poori roti kha gaya.\n\nPar is Hindi kahani mein dono billiyan behnein thi, aur teen din",
         "comments_count": 0,
-        "like_count": 58,
+        "like_count": 57,
         "media_product_type": "REELS",
         "media_type": "VIDEO",
         "permalink": "https://www.instagram.com/reel/DgXzbWVqdwY/",
@@ -172,9 +172,9 @@
           "reach": 1753,
           "saved": 2,
           "shares": 19,
-          "likes": 58,
+          "likes": 57,
           "comments": 0,
-          "total_interactions": 80,
+          "total_interactions": 79,
           "ig_reels_avg_watch_time": 21876,
           "ig_reels_video_view_total_time": 37934449
         }
@@ -229,7 +229,7 @@
         "published": "2026-12-07T18:25:04Z",
         "duration": "PT41S",
         "privacy": "public",
-        "viewCount": 1,
+        "viewCount": 2,
         "likeCount": 0,
         "commentCount": 0
       },
@@ -259,7 +259,7 @@
         "published": "2026-12-03T13:30:15Z",
         "duration": "PT58S",
         "privacy": "public",
-        "viewCount": 1350,
+        "viewCount": 1351,
         "likeCount": 26,
         "commentCount": 0
       },
