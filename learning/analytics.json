@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T18:02:02.052055+00:00",
+  "updated": "2026-12-11T19:25:21.561038+00:00",
   "posts": [
     {
       "slug": "2026-12-07-matka-kankar",
@@ -16,8 +16,8 @@
       "instagram": {
         "like_count": 3,
         "comments_count": 0,
-        "views": 184,
-        "reach": 158,
+        "views": 185,
+        "reach": 159,
         "saved": 0,
         "shares": 0
       }
@@ -42,15 +42,15 @@
         "permalink": "https://www.instagram.com/reel/DgqESIxBzhI/",
         "timestamp": "2026-12-07T18:25:16+0000",
         "insights": {
-          "views": 184,
-          "reach": 158,
+          "views": 185,
+          "reach": 159,
           "saved": 0,
           "shares": 0,
           "likes": 3,
           "comments": 0,
           "total_interactions": 4,
-          "ig_reels_avg_watch_time": 13284,
-          "ig_reels_video_view_total_time": 2138801
+          "ig_reels_avg_watch_time": 13425,
+          "ig_reels_video_view_total_time": 2174953
         }
       },
       {
@@ -105,15 +105,15 @@
         "permalink": "https://www.instagram.com/reel/DghlpY1KRP3/",
         "timestamp": "2026-12-04T15:51:37+0000",
         "insights": {
-          "views": 1391,
-          "reach": 1292,
+          "views": 1392,
+          "reach": 1294,
           "saved": 0,
           "shares": 2,
           "likes": 17,
           "comments": 0,
           "total_interactions": 20,
-          "ig_reels_avg_watch_time": 21051,
-          "ig_reels_video_view_total_time": 27198669
+          "ig_reels_avg_watch_time": 21036,
+          "ig_reels_video_view_total_time": 27199967
         }
       },
       {
@@ -126,15 +126,15 @@
         "permalink": "https://www.instagram.com/reel/Dge3jmyqrMD/",
         "timestamp": "2026-12-03T10:05:43+0000",
         "insights": {
-          "views": 1356,
-          "reach": 1201,
+          "views": 1358,
+          "reach": 1202,
           "saved": 2,
           "shares": 28,
           "likes": 69,
           "comments": 2,
           "total_interactions": 105,
-          "ig_reels_avg_watch_time": 20832,
-          "ig_reels_video_view_total_time": 24624196
+          "ig_reels_avg_watch_time": 20798,
+          "ig_reels_video_view_total_time": 24625420
         }
       },
       {
@@ -147,15 +147,15 @@
         "permalink": "https://www.instagram.com/reel/DgaDCT9KZpV/",
         "timestamp": "2026-12-01T13:09:44+0000",
         "insights": {
-          "views": 1506,
+          "views": 1508,
           "reach": 1316,
           "saved": 3,
           "shares": 25,
           "likes": 46,
           "comments": 2,
           "total_interactions": 80,
-          "ig_reels_avg_watch_time": 19077,
-          "ig_reels_video_view_total_time": 25735100
+          "ig_reels_avg_watch_time": 19050,
+          "ig_reels_video_view_total_time": 25737458
         }
       },
       {
@@ -169,7 +169,7 @@
         "timestamp": "2026-11-30T16:15:36+0000",
         "insights": {
           "views": 1934,
-          "reach": 1753,
+          "reach": 1754,
           "saved": 2,
           "shares": 19,
           "likes": 57,
@@ -189,15 +189,15 @@
         "permalink": "https://www.instagram.com/reel/DgUtj00q-z1/",
         "timestamp": "2026-11-29T11:23:16+0000",
         "insights": {
-          "views": 477,
-          "reach": 419,
+          "views": 478,
+          "reach": 420,
           "saved": 1,
           "shares": 3,
           "likes": 23,
           "comments": 0,
           "total_interactions": 29,
-          "ig_reels_avg_watch_time": 16823,
-          "ig_reels_video_view_total_time": 7318237
+          "ig_reels_avg_watch_time": 16797,
+          "ig_reels_video_view_total_time": 7323893
         }
       },
       {
@@ -211,7 +211,7 @@
         "timestamp": "2026-11-28T18:56:33+0000",
         "insights": {
           "views": 269,
-          "reach": 226,
+          "reach": 227,
           "saved": 1,
           "shares": 405,
           "likes": 15,
@@ -239,7 +239,7 @@
         "published": "2026-12-05T14:30:30Z",
         "duration": "PT1M5S",
         "privacy": "public",
-        "viewCount": 1281,
+        "viewCount": 1285,
         "likeCount": 10,
         "commentCount": 0
       },
@@ -269,7 +269,7 @@
         "published": "2026-12-02T11:00:20Z",
         "duration": "PT1M3S",
         "privacy": "public",
-        "viewCount": 1221,
+        "viewCount": 1222,
         "likeCount": 15,
         "commentCount": 2
       }
