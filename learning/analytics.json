@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T19:25:21.561038+00:00",
+  "updated": "2026-12-12T18:01:24.417836+00:00",
   "posts": [
     {
       "slug": "2026-12-07-matka-kankar",
@@ -9,7 +9,7 @@
       "slot": null,
       "posted_at": "2026-12-07T18:25:23.313929+00:00",
       "youtube": {
-        "viewCount": 3,
+        "viewCount": 4,
         "likeCount": 0,
         "commentCount": 0
       },
@@ -70,8 +70,8 @@
           "likes": 24,
           "comments": 0,
           "total_interactions": 30,
-          "ig_reels_avg_watch_time": 25662,
-          "ig_reels_video_view_total_time": 30974635
+          "ig_reels_avg_watch_time": 25642,
+          "ig_reels_video_view_total_time": 30975804
         }
       },
       {
@@ -91,8 +91,8 @@
           "likes": 22,
           "comments": 0,
           "total_interactions": 23,
-          "ig_reels_avg_watch_time": 25258,
-          "ig_reels_video_view_total_time": 32912045
+          "ig_reels_avg_watch_time": 25240,
+          "ig_reels_video_view_total_time": 32914127
         }
       },
       {
@@ -112,8 +112,8 @@
           "likes": 17,
           "comments": 0,
           "total_interactions": 20,
-          "ig_reels_avg_watch_time": 21036,
-          "ig_reels_video_view_total_time": 27199967
+          "ig_reels_avg_watch_time": 21021,
+          "ig_reels_video_view_total_time": 27202404
         }
       },
       {
@@ -133,8 +133,8 @@
           "likes": 69,
           "comments": 2,
           "total_interactions": 105,
-          "ig_reels_avg_watch_time": 20798,
-          "ig_reels_video_view_total_time": 24625420
+          "ig_reels_avg_watch_time": 20787,
+          "ig_reels_video_view_total_time": 24633675
         }
       },
       {
@@ -154,8 +154,8 @@
           "likes": 46,
           "comments": 2,
           "total_interactions": 80,
-          "ig_reels_avg_watch_time": 19050,
-          "ig_reels_video_view_total_time": 25737458
+          "ig_reels_avg_watch_time": 19039,
+          "ig_reels_video_view_total_time": 25740875
         }
       },
       {
@@ -175,8 +175,8 @@
           "likes": 57,
           "comments": 0,
           "total_interactions": 79,
-          "ig_reels_avg_watch_time": 21866,
-          "ig_reels_video_view_total_time": 37938995
+          "ig_reels_avg_watch_time": 21874,
+          "ig_reels_video_view_total_time": 37973715
         }
       },
       {
@@ -229,7 +229,7 @@
         "published": "2026-12-07T18:25:04Z",
         "duration": "PT41S",
         "privacy": "public",
-        "viewCount": 3,
+        "viewCount": 4,
         "likeCount": 0,
         "commentCount": 0
       },
@@ -269,7 +269,7 @@
         "published": "2026-12-02T11:00:20Z",
         "duration": "PT1M3S",
         "privacy": "public",
-        "viewCount": 1222,
+        "viewCount": 1224,
         "likeCount": 15,
         "commentCount": 2
       }
