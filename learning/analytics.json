@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T18:01:24.417836+00:00",
+  "updated": "2026-12-13T17:31:17.664196+00:00",
   "posts": [
     {
       "slug": "2026-12-07-matka-kankar",
@@ -126,15 +126,15 @@
         "permalink": "https://www.instagram.com/reel/Dge3jmyqrMD/",
         "timestamp": "2026-12-03T10:05:43+0000",
         "insights": {
-          "views": 1358,
-          "reach": 1202,
+          "views": 1359,
+          "reach": 1203,
           "saved": 2,
           "shares": 28,
           "likes": 69,
           "comments": 2,
           "total_interactions": 105,
-          "ig_reels_avg_watch_time": 20787,
-          "ig_reels_video_view_total_time": 24633675
+          "ig_reels_avg_watch_time": 20774,
+          "ig_reels_video_view_total_time": 24638132
         }
       },
       {
@@ -147,15 +147,15 @@
         "permalink": "https://www.instagram.com/reel/DgaDCT9KZpV/",
         "timestamp": "2026-12-01T13:09:44+0000",
         "insights": {
-          "views": 1508,
-          "reach": 1316,
+          "views": 1509,
+          "reach": 1318,
           "saved": 3,
           "shares": 25,
           "likes": 46,
           "comments": 2,
           "total_interactions": 80,
-          "ig_reels_avg_watch_time": 19039,
-          "ig_reels_video_view_total_time": 25740875
+          "ig_reels_avg_watch_time": 19028,
+          "ig_reels_video_view_total_time": 25746072
         }
       },
       {
@@ -249,7 +249,7 @@
         "published": "2026-12-04T13:30:21Z",
         "duration": "PT1M5S",
         "privacy": "public",
-        "viewCount": 1202,
+        "viewCount": 1203,
         "likeCount": 16,
         "commentCount": 0
       },
