@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T17:31:17.664196+00:00",
+  "updated": "2026-12-14T19:01:19.076062+00:00",
   "posts": [
     {
       "slug": "2026-12-07-matka-kankar",
@@ -28,7 +28,7 @@
       {
         "profile": {
           "username": "emostryl",
-          "followers_count": 6,
+          "followers_count": 4,
           "media_count": 9
         }
       },
@@ -239,7 +239,7 @@
         "published": "2026-12-05T14:30:30Z",
         "duration": "PT1M5S",
         "privacy": "public",
-        "viewCount": 1285,
+        "viewCount": 1286,
         "likeCount": 10,
         "commentCount": 0
       },
@@ -269,7 +269,7 @@
         "published": "2026-12-02T11:00:20Z",
         "duration": "PT1M3S",
         "privacy": "public",
-        "viewCount": 1224,
+        "viewCount": 1225,
         "likeCount": 15,
         "commentCount": 2
       }
